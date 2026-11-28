@@ -16,12 +16,28 @@
     "license": "Unsplash License"
   },
   {
-    "file": "food-production.jpg",
-    "alt": "Women bending to tend a cassava field surrounded by palm trees in Sierra Leone.",
-    "photographer": "Annie Spratt",
-    "photographerUrl": "https://unsplash.com/@anniespratt",
-    "pageUrl": "https://unsplash.com/photos/QYcSeY7vuZM",
-    "license": "Unsplash License"
+    "file": "food-production-sweet-potatoes.jpg",
+    "alt": "A large pile of freshly dug sweet potatoes beside stacked white sacks at the edge of a Zeebundu field, with palm trees behind.",
+    "caption": "Sweet potato harvest",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "food-production-spraying.jpg",
+    "alt": "A farm worker in a denim shirt and rubber boots spraying rows of young corn with a backpack sprayer on a Zeebundu farm.",
+    "caption": "Tending young corn",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "food-production-corn-harvest.jpg",
+    "alt": "A heap of freshly picked corn cobs, still in their husks, lying on grass.",
+    "caption": "Corn harvest",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "food-production-corn-rows.jpg",
+    "alt": "Rows of young corn plants running up a red-earth hillside toward trees and a farmhouse.",
+    "caption": "Young corn on the hillside",
+    "license": "Supplied by Zeebundu"
   },
   {
     "file": "cattle-farms.jpg",
@@ -56,12 +72,28 @@
     "license": "Unsplash License"
   },
   {
-    "file": "zeelux.jpg",
-    "alt": "A woman having her hair braided at a salon in Sierra Leone.",
-    "photographer": "Patrick Marah",
-    "photographerUrl": "https://unsplash.com/@pamarah",
-    "pageUrl": "https://unsplash.com/photos/dRL3IE5N1X8",
-    "license": "Unsplash License"
+    "file": "zeelux-lumley-lounge.jpg",
+    "alt": "The ZeeLux Lumley lounge: a pink reception desk, a wall-mounted screen, a gold hanging chair between two pink blossom trees, and a tan sofa under a wood-panelled ceiling.",
+    "caption": "The lounge at ZeeLux, Lumley",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "zeelux-lumley-reception.jpg",
+    "alt": "The pink and gold reception desk at ZeeLux Lumley, with a gold shelf of beauty products and glass-walled treatment rooms behind it.",
+    "caption": "Reception and product display",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "zeelux-lumley-entrance.jpg",
+    "alt": "A pink blossom tree beside a slatted wood and marble wall at ZeeLux Lumley, looking across the tiled floor to a gold console, a round mirror and a crystal chandelier.",
+    "caption": "Looking across the salon floor",
+    "license": "Supplied by Zeebundu"
+  },
+  {
+    "file": "zeelux-lumley-swing-chair.jpg",
+    "alt": "A gold hanging chair with striped cushions between two pink blossom trees, against a wood and marble wall at ZeeLux Lumley.",
+    "caption": "The hanging chair",
+    "license": "Supplied by Zeebundu"
   },
   {
     "file": "zee-empowered.jpg",

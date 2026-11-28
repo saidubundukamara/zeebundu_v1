@@ -1,21 +1,36 @@
 # Seed media credits
 
+## Supplied by Zeebundu
+
+Real photography from the client. These stay.
+
+| File                                 | Shows                                                         |
+| ------------------------------------ | ------------------------------------------------------------- |
+| `zeelux-lumley-lounge.jpg`           | ZeeLux Lumley lounge, reception desk and hanging chair (main) |
+| `zeelux-lumley-reception.jpg`        | ZeeLux Lumley reception desk and product display              |
+| `zeelux-lumley-entrance.jpg`         | ZeeLux Lumley salon floor, seen past a blossom tree           |
+| `zeelux-lumley-swing-chair.jpg`      | ZeeLux Lumley hanging chair between two blossom trees         |
+| `food-production-sweet-potatoes.jpg` | Sweet potato harvest piled beside filled sacks (main)         |
+| `food-production-spraying.jpg`       | A farm worker spraying rows of young corn                     |
+| `food-production-corn-harvest.jpg`   | A heap of freshly picked corn cobs                            |
+| `food-production-corn-rows.jpg`      | Young corn in rows on a hillside                              |
+
+## Temporary
+
 Temporary seed photography. Replace with real Zeebundu photography before launch.
 
-All photos are from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license).
+All photos below are from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license).
 
 | File                           | Shows                                                                                                 | Location                                    | Photographer                                                  | Photo                                                  |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------ |
-| `gas-station.jpg`             | People standing by the fuel pumps at a small roadside gas station in Freetown, Sierra Leone.          | Freetown, Sierra Leone                      | [Random Institute](https://unsplash.com/@randominstitute)     | [VL-a8GYUE-0](https://unsplash.com/photos/VL-a8GYUE-0) |
+| `gas-station.jpg`              | People standing by the fuel pumps at a small roadside gas station in Freetown, Sierra Leone.          | Freetown, Sierra Leone                      | [Random Institute](https://unsplash.com/@randominstitute)     | [VL-a8GYUE-0](https://unsplash.com/photos/VL-a8GYUE-0) |
 | `hotels-resorts.jpg`           | Aerial view of a beach resort with thatched chalets, palm trees and a swimming pool in Tegbi, Ghana.  | Tegbi, Ghana                                | [Etornam Ahiator](https://unsplash.com/@etornamahiator)       | [SL8ZpfUyOAU](https://unsplash.com/photos/SL8ZpfUyOAU) |
-| `food-production.jpg`       | Women bending to tend a cassava field surrounded by palm trees in Sierra Leone.                       | Sierra Leone                                | [Annie Spratt](https://unsplash.com/@anniespratt)             | [QYcSeY7vuZM](https://unsplash.com/photos/QYcSeY7vuZM) |
-| `cattle-farms.jpg`                | A herd of long-horned cattle walking down a dusty road in Senegal.                                    | Senegal                                     | [Carlos Torres](https://unsplash.com/@elcarito)               | [QS_0VPaTpco](https://unsplash.com/photos/QS_0VPaTpco) |
-| `heart2heart-water.jpg`         | Rows of sealed plastic water bottles with white caps packed closely together.                         | Not stated                                  | [Jonathan Chng](https://unsplash.com/@jon_chng)               | [OTDyDgPoJ_0](https://unsplash.com/photos/OTDyDgPoJ_0) |
+| `cattle-farms.jpg`             | A herd of long-horned cattle walking down a dusty road in Senegal.                                    | Senegal                                     | [Carlos Torres](https://unsplash.com/@elcarito)               | [QS_0VPaTpco](https://unsplash.com/photos/QS_0VPaTpco) |
+| `heart2heart-water.jpg`        | Rows of sealed plastic water bottles with white caps packed closely together.                         | Not stated                                  | [Jonathan Chng](https://unsplash.com/@jon_chng)               | [OTDyDgPoJ_0](https://unsplash.com/photos/OTDyDgPoJ_0) |
 | `natural-juices.jpg`           | A basket piled with ripe mangoes at an outdoor market in Ikeja, Lagos.                                | Ogba, Ikeja, Nigeria                        | [Ima Enoch](https://unsplash.com/@ima_ayo)                    | [HMV4-a9P2cM](https://unsplash.com/photos/HMV4-a9P2cM) |
 | `pharmacy.jpg`                 | A pharmacy shelf stocked with bottles and boxes of medicine.                                          | Fall River, MA, USA                         | [David Trinks](https://unsplash.com/@dtrinksrph)              | [FLntgQJNjD0](https://unsplash.com/photos/FLntgQJNjD0) |
-| `zeelux.jpg`          | A woman having her hair braided at a salon in Sierra Leone.                                           | Sierra Leone                                | [Patrick Marah](https://unsplash.com/@pamarah)                | [dRL3IE5N1X8](https://unsplash.com/photos/dRL3IE5N1X8) |
-| `zee-empowered.jpg`    | A woman arranging stock in her small clothing boutique in Abuja.                                      | Abuja, Nigeria                              | [Muhammad-Taha Ibrahim](https://unsplash.com/@planeteelevene) | [zoWuHiPJYHc](https://unsplash.com/photos/zoWuHiPJYHc) |
-| `zeemart-360.jpg`         | A woman pushing a shopping cart down a well-stocked supermarket aisle in Lagos.                       | Lagos, Nigeria                              | [Ninthgrid](https://unsplash.com/@ninthgrid_)                 | [mybgdVT2vkw](https://unsplash.com/photos/mybgdVT2vkw) |
+| `zee-empowered.jpg`            | A woman arranging stock in her small clothing boutique in Abuja.                                      | Abuja, Nigeria                              | [Muhammad-Taha Ibrahim](https://unsplash.com/@planeteelevene) | [zoWuHiPJYHc](https://unsplash.com/photos/zoWuHiPJYHc) |
+| `zeemart-360.jpg`              | A woman pushing a shopping cart down a well-stocked supermarket aisle in Lagos.                       | Lagos, Nigeria                              | [Ninthgrid](https://unsplash.com/@ninthgrid_)                 | [mybgdVT2vkw](https://unsplash.com/photos/mybgdVT2vkw) |
 | `energy.jpg`                   | High view of a yellow fuel tanker truck driving through a road junction in Victoria Island, Lagos.    | Victoria Island, Lagos, Nigeria             | [Onaopemipo Oladipupo](https://unsplash.com/@onaopemipo)      | [2Gnn4G83fBI](https://unsplash.com/photos/2Gnn4G83fBI) |
 | `hospitality.jpg`              | Aerial view of a white sand beach, turquoise water and a jetty at Tokeh, Sierra Leone.                | Tokeh, Sierra Leone                         | [radwan skeiky](https://unsplash.com/@radwanskeiky)           | [VCsLRRvKE1c](https://unsplash.com/photos/VCsLRRvKE1c) |
 | `agriculture-food.jpg`         | Women planting cassava in a field in Sierra Leone, one carrying a toddler on her back.                | Sierra Leone                                | [Annie Spratt](https://unsplash.com/@anniespratt)             | [2INKkSrEmc8](https://unsplash.com/photos/2INKkSrEmc8) |
