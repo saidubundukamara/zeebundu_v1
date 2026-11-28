@@ -10,10 +10,17 @@ Real photography from the client. These stay.
 | `zeelux-lumley-reception.jpg`        | ZeeLux Lumley reception desk and product display              |
 | `zeelux-lumley-entrance.jpg`         | ZeeLux Lumley salon floor, seen past a blossom tree           |
 | `zeelux-lumley-swing-chair.jpg`      | ZeeLux Lumley hanging chair between two blossom trees         |
+| `zeelux-lunsar-salon-floor.jpg`      | ZeeLux Lunsar salon floor                                     |
+| `zeelux-lunsar-entrance.jpg`         | ZeeLux Lunsar entrance stairway and sign                      |
+| `zeelux-lunsar-pedicure-lounge.jpg`  | ZeeLux Lunsar pedicure chairs and nail bar                    |
+| `zeelux-lunsar-pedicure-chairs.jpg`  | ZeeLux Lunsar pedicure stations                               |
+| `zeelux-lunsar-hair-station.jpg`     | ZeeLux Lunsar hair-wash chair and nail polish wall            |
 | `food-production-sweet-potatoes.jpg` | Sweet potato harvest piled beside filled sacks (main)         |
 | `food-production-spraying.jpg`       | A farm worker spraying rows of young corn                     |
 | `food-production-corn-harvest.jpg`   | A heap of freshly picked corn cobs                            |
 | `food-production-corn-rows.jpg`      | Young corn in rows on a hillside                              |
+| `cattle-farms-herd.jpg`              | Cattle herd and a calf in a fenced pen (main)                 |
+| `cattle-farms-enclosure.jpg`         | A long-horned cow in the enclosure                            |
 
 ## Temporary
 
@@ -25,7 +32,6 @@ All photos below are from [Unsplash](https://unsplash.com) under the [Unsplash L
 | ------------------------------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------ |
 | `gas-station.jpg`              | People standing by the fuel pumps at a small roadside gas station in Freetown, Sierra Leone.          | Freetown, Sierra Leone                      | [Random Institute](https://unsplash.com/@randominstitute)     | [VL-a8GYUE-0](https://unsplash.com/photos/VL-a8GYUE-0) |
 | `hotels-resorts.jpg`           | Aerial view of a beach resort with thatched chalets, palm trees and a swimming pool in Tegbi, Ghana.  | Tegbi, Ghana                                | [Etornam Ahiator](https://unsplash.com/@etornamahiator)       | [SL8ZpfUyOAU](https://unsplash.com/photos/SL8ZpfUyOAU) |
-| `cattle-farms.jpg`             | A herd of long-horned cattle walking down a dusty road in Senegal.                                    | Senegal                                     | [Carlos Torres](https://unsplash.com/@elcarito)               | [QS_0VPaTpco](https://unsplash.com/photos/QS_0VPaTpco) |
 | `heart2heart-water.jpg`        | Rows of sealed plastic water bottles with white caps packed closely together.                         | Not stated                                  | [Jonathan Chng](https://unsplash.com/@jon_chng)               | [OTDyDgPoJ_0](https://unsplash.com/photos/OTDyDgPoJ_0) |
 | `natural-juices.jpg`           | A basket piled with ripe mangoes at an outdoor market in Ikeja, Lagos.                                | Ogba, Ikeja, Nigeria                        | [Ima Enoch](https://unsplash.com/@ima_ayo)                    | [HMV4-a9P2cM](https://unsplash.com/photos/HMV4-a9P2cM) |
 | `pharmacy.jpg`                 | A pharmacy shelf stocked with bottles and boxes of medicine.                                          | Fall River, MA, USA                         | [David Trinks](https://unsplash.com/@dtrinksrph)              | [FLntgQJNjD0](https://unsplash.com/photos/FLntgQJNjD0) |
