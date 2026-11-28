@@ -12,6 +12,9 @@ export type SeedBusiness = {
   stats?: { value: string; label: string }[]
   /** Only the place and district; addresses, phones and hours wait for verification */
   locations?: { name: string; district?: string }[]
+  /** Seed photo base names (src/seed/media). Without a hero, the photo named after the slug is used. */
+  heroImage?: string
+  gallery?: string[]
   featured: boolean
   order: number // position within the course, in sector order
 }

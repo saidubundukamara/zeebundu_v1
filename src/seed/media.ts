@@ -7,15 +7,17 @@ import type { Payload } from 'payload'
 import { isLocalDatabase } from './env'
 
 /**
- * Temporary seed photography (Unsplash License), listed in src/seed/media/credits.json.
- * Replace with real Zeebundu photography before launch (docs/LAUNCH_CHECKLIST.md).
+ * Seed photography, listed in src/seed/media/credits.json. Entries with a photographer are
+ * temporary Unsplash photos to replace before launch (docs/LAUNCH_CHECKLIST.md); the rest
+ * were supplied by Zeebundu and carry their own caption.
  */
 type Credit = {
   file: string
   alt: string
-  photographer: string
+  caption?: string
+  photographer?: string
   photographerUrl?: string
-  pageUrl: string
+  pageUrl?: string
   license: string
 }
 
@@ -46,7 +48,9 @@ export async function seedMedia(payload: Payload): Promise<Record<string, number
   for (const credit of credits) {
     const filePath = path.join(dir, credit.file)
     if (!existsSync(filePath)) continue
-    const caption = `Photo: ${credit.photographer} on Unsplash (temporary)`
+    const caption =
+      credit.caption ??
+      (credit.photographer ? `Photo: ${credit.photographer} on Unsplash (temporary)` : null)
     const existing = await payload.find({
       collection: 'media',
       // Payload may store "pharmacy-1.jpg" if a same-named file already existed, so also

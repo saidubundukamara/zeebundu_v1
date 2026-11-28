@@ -114,7 +114,12 @@ async function seed() {
   for (const business of businesses) {
     const sector = sectorIDs[business.sector]
     if (!sector) throw new Error(`Unknown sector "${business.sector}" for ${business.name}`)
-    const heroImage = businessPhoto(business.slug, business.sector)
+    const heroImage =
+      (business.heroImage && photo(photos, business.heroImage)) ||
+      businessPhoto(business.slug, business.sector)
+    const gallery = (business.gallery ?? [])
+      .map((name) => photo(photos, name))
+      .filter((id) => id !== undefined)
     businessIDs[business.slug] = await upsertBySlug(payload, 'businesses', business.slug, {
       name: business.name,
       sector,
@@ -130,6 +135,7 @@ async function seed() {
       order: business.order,
       meta: { title: `${business.name} | Zeebundu`, description: business.summary },
       ...(heroImage && { heroImage }),
+      ...(gallery.length > 0 && { gallery }),
       _status: 'published',
     })
   }
