@@ -13,8 +13,10 @@ export function Gallery({ images }: { images?: (number | MediaDoc)[] | null }) {
   return (
     <ul className="grid grid-cols-2 gap-x-3 gap-y-4 md:grid-cols-4">
       {docs.map((img, i) => {
-        const lead = i === 0
-        const wide = !lead && i === docs.length - 1 && docs.length % 2 === 0
+        // Two photos sit side by side as equals; from three up, the first one leads
+        const pair = docs.length === 2
+        const lead = i === 0 && !pair
+        const wide = pair || (!lead && i === docs.length - 1 && docs.length % 2 === 0)
         return (
           <li key={img.id} className={cn(lead && 'col-span-2 row-span-2', wide && 'col-span-2')}>
             {/* The photo takes whatever the caption leaves, so tiles in a row stay aligned */}
